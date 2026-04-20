@@ -1,0 +1,29 @@
+
+
+-4 -3 -2 -1 0 1 2 3 4
+
+
+1. Find Given number is positive or negative?
+
+== , < , > , <=, >=
+
+
+4/2 = 2 0
+5/2 = 2 1
+
+2. Find a given number is even or odd?
+
+
+80-100 = A+
+70-79 = A 
+60-69 = A-
+50-59 = B
+40-49 = C
+33-39 = D
+less than 33 = F
+
+less then 0 greater than 100 => Invalid Mark
+
+logical Operator:
+|| => 0r
+&& => and
